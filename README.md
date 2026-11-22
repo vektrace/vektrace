@@ -17,6 +17,7 @@
 
 - **[meteorite](https://github.com/vektrace/meteorite)** - Fast, Secure & Easy-to-use Matrix client in Rust
 - **[ion-mail](https://github.com/vektrace/ion-mail)** - Mail CLI in Rust supporting all mail functions & OAuth2 login
+- **[create2](https://github.com/vektrace/create2)** - Rust library for controlling iRobot Create 2 robots
 - **[Matrix Rust SDK](https://github.com/matrix-org/matrix-rust-sdk)** - Contributing to help resolve issues to improve stability
 - and more...
 
